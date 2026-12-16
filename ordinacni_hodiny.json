@@ -380,6 +380,16 @@
         "closed": false,
         "note": "Ordinace otevřena - MUDr. Zvolánková Anežka, 10:00-14:00)",
         "_id": "6b2296cb664cd2fc829b2b48"
+      },
+      {
+        "day": {
+          "m_o": "0600",
+          "a_c": "1430"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - akutní případy ošetří MUDr. Kotyzová Moravcová, Krucemburk, 7:30-11:00 hod.",
+        "_id": "6b22978c664cd2fc829b3080"
       }
     ],
     "nurse": "Jaroslava Černíková",
