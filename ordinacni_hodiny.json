@@ -245,7 +245,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0630",
+          "a_c": "1200"
+        },
+        "date": "18122026",
+        "closed": false,
+        "note": "Ordinace otevřena - běžný provoz (MUDr. Francová 06:30-12:00)",
+        "_id": "6b229222664cd2fc829b1166"
+      }
+    ],
     "nurse": "Jaroslava Černíková",
     "phone": "+420 910 444 698, +420 569 333 548",
     "email": "diapra@sdamp.cz",
@@ -309,7 +320,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0630",
+          "a_c": "1200"
+        },
+        "date": "18122026",
+        "closed": false,
+        "note": "Ordinace otevřena - běžný provoz (MUDr. Francová 06:30-12:00)",
+        "_id": "6b229222664cd2fc829b11c1"
+      }
+    ],
     "nurse": "Jaroslava Černíková",
     "phone": "+420 910444688, +420 910 444 698, +420 569 333 548",
     "email": "endochotebor@sdamp.cz",
