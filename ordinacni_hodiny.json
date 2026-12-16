@@ -181,7 +181,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0630",
+          "a_c": "1400"
+        },
+        "date": "21122026",
+        "closed": false,
+        "note": "Ordinace otevřena - běžný provoz, sestra v ordinaci 06:30-14:00",
+        "_id": "6b22a5d1664cd2fc829b9786"
+      }
+    ],
     "nurse": "",
     "phone": "",
     "email": "",
