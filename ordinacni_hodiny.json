@@ -1350,6 +1350,16 @@
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
         "_id": "6b229cd7664cd2fc829b4db8"
+      },
+      {
+        "day": {
+          "m_o": "1300",
+          "a_c": "1900"
+        },
+        "date": "23122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
+        "_id": "6b229d01664cd2fc829b527a"
       }
     ],
     "nurse": "Martina Piskačová",
@@ -1435,6 +1445,16 @@
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
         "_id": "6b229cd7664cd2fc829b4dee"
+      },
+      {
+        "day": {
+          "m_o": "1300",
+          "a_c": "1900"
+        },
+        "date": "23122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
+        "_id": "6b229d01664cd2fc829b52ae"
       }
     ],
     "nurse": "Martina Piskačová",
