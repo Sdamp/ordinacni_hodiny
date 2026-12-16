@@ -1343,13 +1343,13 @@
       },
       {
         "day": {
-          "m_o": "0800",
-          "a_c": "1200"
+          "m_o": "0700",
+          "a_c": "1300"
         },
         "date": "22122026",
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
-        "_id": "6b229b71664cd2fc829b443c"
+        "_id": "6b229cd7664cd2fc829b4db8"
       }
     ],
     "nurse": "Martina Piskačová",
@@ -1428,13 +1428,13 @@
       },
       {
         "day": {
-          "m_o": "0800",
-          "a_c": "1200"
+          "m_o": "0700",
+          "a_c": "1300"
         },
         "date": "22122026",
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
-        "_id": "6b229b71664cd2fc829b4470"
+        "_id": "6b229cd7664cd2fc829b4dee"
       }
     ],
     "nurse": "Martina Piskačová",
@@ -1513,13 +1513,13 @@
       },
       {
         "day": {
-          "m_o": "0800",
-          "a_c": "1200"
+          "m_o": "0700",
+          "a_c": "1300"
         },
         "date": "22122026",
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
-        "_id": "6b229b71664cd2fc829b4493"
+        "_id": "6b229cd7664cd2fc829b4e12"
       }
     ],
     "nurse": null,
