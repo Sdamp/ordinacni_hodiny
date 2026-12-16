@@ -370,6 +370,16 @@
         "closed": false,
         "note": "Ordinace otevřena - běžný provoz (MUDr. Doležalová Aneta, 09:00-11:00)",
         "_id": "6b22968a664cd2fc829b26b8"
+      },
+      {
+        "day": {
+          "m_o": "0600",
+          "a_c": "1200"
+        },
+        "date": "30122026",
+        "closed": false,
+        "note": "Ordinace otevřena - MUDr. Zvolánková Anežka, 10:00-14:00)",
+        "_id": "6b2296cb664cd2fc829b2b48"
       }
     ],
     "nurse": "Jaroslava Černíková",
