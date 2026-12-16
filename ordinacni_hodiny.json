@@ -1360,6 +1360,16 @@
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
         "_id": "6b229d01664cd2fc829b527a"
+      },
+      {
+        "day": {
+          "m_o": "0800",
+          "a_c": "1200"
+        },
+        "date": "29122026",
+        "closed": false,
+        "note": "Ordinace otevřena - MUDr. Mgr. Špitálníková, Ph.D., 08:00-12:00",
+        "_id": "6b22a021664cd2fc829b60e1"
       }
     ],
     "nurse": "Martina Piskačová",
@@ -1455,6 +1465,16 @@
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
         "_id": "6b229d01664cd2fc829b52ae"
+      },
+      {
+        "day": {
+          "m_o": "0800",
+          "a_c": "1200"
+        },
+        "date": "29122026",
+        "closed": false,
+        "note": "Ordinace otevřena - MUDr. Mgr. Špitálníková, Ph.D., 08:00-12:00",
+        "_id": "6b22a021664cd2fc829b6117"
       }
     ],
     "nurse": "Martina Piskačová",
@@ -1550,6 +1570,16 @@
         "closed": false,
         "note": "Ordinace otevřena - běžný provoz (MUDr. Josef Málek, 07:00-13:00)",
         "_id": "6b229f57664cd2fc829b5c14"
+      },
+      {
+        "day": {
+          "m_o": "0800",
+          "a_c": "1200"
+        },
+        "date": "29122026",
+        "closed": false,
+        "note": "Ordinace otevřena - MUDr. Mgr. Špitálníková, Ph.D., 08:00-12:00",
+        "_id": "6b22a021664cd2fc829b613c"
       }
     ],
     "nurse": null,
