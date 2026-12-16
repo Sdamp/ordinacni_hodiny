@@ -2002,6 +2002,16 @@
         "closed": false,
         "note": "MUDR. Zvolánková neordinuje. V ordinaci bude přítomna sestra 06:00-15:00 hod.",
         "_id": "6b2286d5664cd2fc829aeaf6"
+      },
+      {
+        "day": {
+          "m_o": "0600",
+          "a_c": "0730"
+        },
+        "date": "22122026",
+        "closed": false,
+        "note": "Zavřeno - akutní případy ošetří MUDr. Zvolánková, Poliklinika Chotěboř, 8:00-11:00 hod.",
+        "_id": "6b2287c8664cd2fc829aef88"
       }
     ],
     "nurse": "Eva Zelená",
