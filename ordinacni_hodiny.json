@@ -390,6 +390,16 @@
         "closed": false,
         "note": "Zavřeno - akutní případy ošetří MUDr. Kotyzová Moravcová, Krucemburk, 7:30-11:00 hod.",
         "_id": "6b22978c664cd2fc829b3080"
+      },
+      {
+        "day": {
+          "m_o": "0600",
+          "a_c": "1200"
+        },
+        "date": "28122026",
+        "closed": false,
+        "note": "Ordinace otevřena - běžný provoz (MUDr. Mgr. Špitálníková, Ph.D., 06:00-12:00)",
+        "_id": "6b2298a5664cd2fc829b3550"
       }
     ],
     "nurse": "Jaroslava Černíková",
