@@ -1140,6 +1140,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 17.12.2026 do 03.01.2027.",
         "_id": "6b22aaab664cd2fc829bdac0"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1500"
+        },
+        "date": "30122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 17.12.2026 do 03.01.2027.",
+        "_id": "6b22aac4664cd2fc829bdf93"
       }
     ],
     "nurse": "Pavla Málková",
