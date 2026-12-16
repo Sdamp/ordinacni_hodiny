@@ -191,6 +191,16 @@
         "closed": false,
         "note": "Ordinace otevřena - běžný provoz, sestra v ordinaci 06:30-14:00",
         "_id": "6b22a5d1664cd2fc829b9786"
+      },
+      {
+        "day": {
+          "m_o": "0600",
+          "a_c": "1200"
+        },
+        "date": "22122026",
+        "closed": false,
+        "note": "Zavřeno - akutní případy ošetří MUDr. Zvolánková, Poliklinika Chotěboř, 8:00-11:00 hod.",
+        "_id": "6b22a5f9664cd2fc829b9c28"
       }
     ],
     "nurse": "",
