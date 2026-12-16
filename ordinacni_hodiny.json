@@ -231,6 +231,16 @@
         "closed": false,
         "note": "Zavřeno - akutní případy ošetří MUDr. Doležálková Aneta, Poliklinika Chotěboř, 09:00-11:00 hod.",
         "_id": "6b22a744664cd2fc829baa95"
+      },
+      {
+        "day": {
+          "m_o": "0630",
+          "a_c": "1400"
+        },
+        "date": "30122026",
+        "closed": false,
+        "note": "Zavřeno - akutní případy ošetří MUDr. Zvolánková, Poliklinika Chotěboř, 10:00-14:00 hod.",
+        "_id": "6b22a7ad664cd2fc829bafae"
       }
     ],
     "nurse": "",
