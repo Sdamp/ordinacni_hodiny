@@ -2065,6 +2065,16 @@
         "closed": false,
         "note": "Ordinace otevřena - MUDr. Mgr. Špitálníková, Ph.D., 08:00-12:00",
         "_id": "6b22a3b7664cd2fc829b89f2"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "30122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Šauer Filip, Hlinsko, 07:30-11:30 hod.",
+        "_id": "6b22a3f3664cd2fc829b8e4d"
       }
     ],
     "nurse": null,
