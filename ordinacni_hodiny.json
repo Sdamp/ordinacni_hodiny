@@ -2045,6 +2045,16 @@
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
         "_id": "6b22a33a664cd2fc829b8142"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "28122026",
+        "closed": false,
+        "note": "Ordinace otevřena - běžný provoz, MUDr. Málek Josef, 07:00-13:00",
+        "_id": "6b22a383664cd2fc829b8599"
       }
     ],
     "nurse": null,
