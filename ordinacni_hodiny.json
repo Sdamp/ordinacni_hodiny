@@ -2075,6 +2075,16 @@
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Šauer Filip, Hlinsko, 07:30-11:30 hod.",
         "_id": "6b22a3f3664cd2fc829b8e4d"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Šauer Filip, Hlinsko, 07:30-11:30 hod.",
+        "_id": "6b22a410664cd2fc829b92a9"
       }
     ],
     "nurse": null,
