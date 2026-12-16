@@ -1495,6 +1495,16 @@
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Šauer Filip, Hlinsko, 07:30-11:30 hod.",
         "_id": "6b22a0c6664cd2fc829b65e3"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1500"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Šauer Filip, Hlinsko, 07:30-11:30 hod.",
+        "_id": "6b22a0d1664cd2fc829b6a57"
       }
     ],
     "nurse": "Martina Piskačová",
@@ -1600,6 +1610,16 @@
         "closed": false,
         "note": "Ordinace otevřena - MUDr. Mgr. Špitálníková, Ph.D., 08:00-12:00",
         "_id": "6b22a021664cd2fc829b613c"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1500"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Šauer Filip, Hlinsko, 07:30-11:30 hod.",
+        "_id": "6b22a0d1664cd2fc829b6a7d"
       }
     ],
     "nurse": null,
