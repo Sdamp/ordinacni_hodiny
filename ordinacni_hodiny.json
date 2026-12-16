@@ -2012,6 +2012,16 @@
         "closed": false,
         "note": "Zavřeno - akutní případy ošetří MUDr. Zvolánková, Poliklinika Chotěboř, 8:00-11:00 hod.",
         "_id": "6b2287c8664cd2fc829aef88"
+      },
+      {
+        "day": {
+          "m_o": "1600",
+          "a_c": "1800"
+        },
+        "date": "23122026",
+        "closed": false,
+        "note": "Zavřeno - akutní případy ošetří MUDr. Mgr. Špitálníková, Ph.D., Poliklinika Chotěboř, 6:00-12:00 hod.",
+        "_id": "6b228870664cd2fc829af444"
       }
     ],
     "nurse": "Eva Zelená",
