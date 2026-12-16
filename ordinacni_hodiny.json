@@ -241,6 +241,16 @@
         "closed": false,
         "note": "Zavřeno - akutní případy ošetří MUDr. Zvolánková, Poliklinika Chotěboř, 10:00-14:00 hod.",
         "_id": "6b22a7ad664cd2fc829bafae"
+      },
+      {
+        "day": {
+          "m_o": "1200",
+          "a_c": "1500"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - akutní případy ošetří MUDr. Kotyzová Moravcová, Krucemburk, 7:30-11:00 hod.",
+        "_id": "6b22a7c5664cd2fc829bb452"
       }
     ],
     "nurse": "",
