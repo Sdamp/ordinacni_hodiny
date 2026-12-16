@@ -2025,6 +2025,16 @@
         "closed": false,
         "note": "Zavřeno - zástup MUDr. Pavlišová, Hlinsko, 08:00-12:00 hod.",
         "_id": "6b22a2e9664cd2fc829b7899"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "22122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Jaroslava Hrbková, Hlinsko, 08:00-12:00 hod.",
+        "_id": "6b22a30d664cd2fc829b7ced"
       }
     ],
     "nurse": null,
