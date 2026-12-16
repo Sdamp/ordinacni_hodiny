@@ -2055,6 +2055,16 @@
         "closed": false,
         "note": "Ordinace otevřena - běžný provoz, MUDr. Málek Josef, 07:00-13:00",
         "_id": "6b22a383664cd2fc829b8599"
+      },
+      {
+        "day": {
+          "m_o": "0800",
+          "a_c": "1200"
+        },
+        "date": "29122026",
+        "closed": false,
+        "note": "Ordinace otevřena - MUDr. Mgr. Špitálníková, Ph.D., 08:00-12:00",
+        "_id": "6b22a3b7664cd2fc829b89f2"
       }
     ],
     "nurse": null,
