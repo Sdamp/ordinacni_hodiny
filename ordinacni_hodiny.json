@@ -2076,6 +2076,16 @@
         "closed": false,
         "note": "MUDr. Turinský neordinuje - nemoc. Sestra v ordinaci 07:00-10:00",
         "_id": "6b227dbc664cd2fc829abce7"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1000"
+        },
+        "date": "22012027",
+        "closed": false,
+        "note": "MUDr. Turinský neordinuje - nemoc. Sestra v ordinaci 07:00-10:00",
+        "_id": "6b227dd0664cd2fc829ac113"
       }
     ],
     "nurse": null,
