@@ -330,6 +330,16 @@
         "closed": false,
         "note": "Ordinace otevřena - běžný provoz (MUDr. Francová 06:30-12:00)",
         "_id": "6b229222664cd2fc829b11c1"
+      },
+      {
+        "day": {
+          "m_o": "0600",
+          "a_c": "1200"
+        },
+        "date": "21122026",
+        "closed": false,
+        "note": "Ordinace otevřena - běžný provoz (MUDr. Mgr. Špitálníková, Ph.D., 06:00-12:00)",
+        "_id": "6b229276664cd2fc829b164d"
       }
     ],
     "nurse": "Jaroslava Černíková",
