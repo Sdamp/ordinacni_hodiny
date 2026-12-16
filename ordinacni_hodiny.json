@@ -2032,6 +2032,16 @@
         "closed": false,
         "note": "Zavřeno - akutní případy ošetří MUDr. Mgr. Špitálníková, Ph.D., Poliklinika Chotěboř, 6:00-12:00 hod.",
         "_id": "6b2288b7664cd2fc829af8c3"
+      },
+      {
+        "day": {
+          "m_o": "0730",
+          "a_c": "1200"
+        },
+        "date": "29122026",
+        "closed": false,
+        "note": "Ordinace otevřena - běžný provoz (MUDr. Kotyzová Moravcová 07:30-12:00)",
+        "_id": "6b2289c2664cd2fc829afd77"
       }
     ],
     "nurse": "Eva Zelená",
