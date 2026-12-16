@@ -1330,7 +1330,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1200"
+        },
+        "date": "18122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Pavlišová, Hlinsko, 08:00-12:00 hod.",
+        "_id": "6b2299e4664cd2fc829b39ef"
+      }
+    ],
     "nurse": "Martina Piskačová",
     "phone": "+420 910 444 694",
     "email": "endohlinsko@sdamp.cz",
@@ -1394,7 +1405,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1200"
+        },
+        "date": "18122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Pavlišová, Hlinsko, 08:00-12:00 hod.",
+        "_id": "6b2299e4664cd2fc829b3a23"
+      }
+    ],
     "nurse": "Martina Piskačová",
     "phone": "+420 910 444 694",
     "email": "endohlinsko@sdamp.cz",
