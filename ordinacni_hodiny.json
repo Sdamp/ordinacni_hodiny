@@ -2005,7 +2005,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1500"
+        },
+        "date": "18122026",
+        "closed": false,
+        "note": "Zavřeno - zástup MUDr. Pavlišová, Hlinsko, 08:00-12:00 hod.",
+        "_id": "6b22a2ca664cd2fc829b7422"
+      }
+    ],
     "nurse": null,
     "phone": "+420 910 444 694",
     "email": "endohlinsko@sdamp.cz",
