@@ -1961,6 +1961,16 @@
         "closed": false,
         "note": "MUDr. Turinský neordinuje - nemoc. Sestra v ordinaci 11:00-13:00",
         "_id": "6b227bc8664cd2fc829a9968"
+      },
+      {
+        "day": {
+          "m_o": "1100",
+          "a_c": "1300"
+        },
+        "date": "22012027",
+        "closed": false,
+        "note": "MUDr. Turinský neordinuje - nemoc. Sestra v ordinaci 11:00-13:00",
+        "_id": "6b227bd6664cd2fc829a9da1"
       }
     ],
     "nurse": "Eva Zelená",
