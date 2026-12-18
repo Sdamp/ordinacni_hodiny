@@ -1021,6 +1021,16 @@
         "closed": false,
         "note": "Dnes setra v ordinaci 08:00-12:00.",
         "_id": "6b254ffe6ee6d1bb7828953a"
+      },
+      {
+        "day": {
+          "m_o": "0800",
+          "a_c": "1300"
+        },
+        "date": "22122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
+        "_id": "6b2550316ee6d1bb782899fa"
       }
     ],
     "nurse": "Eva Dvořáková, Dis",
