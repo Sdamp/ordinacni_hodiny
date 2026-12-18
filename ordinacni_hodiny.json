@@ -3443,6 +3443,16 @@
         "closed": false,
         "note": "Ordinace otevřena - běžný provoz, dle objednání. ",
         "_id": "6b254bad6ee6d1bb78286319"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1500"
+        },
+        "date": "28122026",
+        "closed": false,
+        "note": "Ordinace otevřena - běžný provoz, dle objednání. ",
+        "_id": "6b254bbc6ee6d1bb78286790"
       }
     ],
     "nurse": "",
