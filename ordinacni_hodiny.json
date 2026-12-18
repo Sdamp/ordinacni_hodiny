@@ -1061,6 +1061,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
         "_id": "6b25506a6ee6d1bb7828a869"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "30122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
+        "_id": "6b2550766ee6d1bb7828ad26"
       }
     ],
     "nurse": "Eva Dvořáková, Dis",
