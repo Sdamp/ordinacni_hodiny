@@ -3016,6 +3016,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 23.12.2026 do 03.01.2027",
         "_id": "6b2534cf6ee6d1bb78278a07"
+      },
+      {
+        "day": {
+          "m_o": "0615",
+          "a_c": "1715"
+        },
+        "date": "29122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 23.12.2026 do 03.01.2027",
+        "_id": "6b2534d66ee6d1bb78278e64"
       }
     ],
     "nurse": "Martina Topinková DiS.",
