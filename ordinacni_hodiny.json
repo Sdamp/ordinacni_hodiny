@@ -810,6 +810,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 21.12.2026 do 03.01.2027",
         "_id": "6b2548946ee6d1bb7828429d"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1500"
+        },
+        "date": "28122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 21.12.2026 do 03.01.2027",
+        "_id": "6b2548a26ee6d1bb78284712"
       }
     ],
     "nurse": "Mgr. Karolína Kotková",
