@@ -1862,13 +1862,13 @@
     "irregular_changes": [
       {
         "day": {
-          "m_o": "0700",
+          "m_o": "0730",
           "a_c": "1130"
         },
         "date": "29122026",
         "closed": false,
-        "note": "Zavřeno - neordinuje se od 23.12.2026 do 03.01.2027",
-        "_id": "6b253d396ee6d1bb7827ed66"
+        "note": "Zavřeno - neordinuje se od 18.12.2026 do 03.01.2027",
+        "_id": "6b2542196ee6d1bb78281782"
       },
       {
         "day": {
