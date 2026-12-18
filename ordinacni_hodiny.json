@@ -2911,6 +2911,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 23.12.2026 do 03.01.2027",
         "_id": "6b2533a56ee6d1bb782777c0"
+      },
+      {
+        "day": {
+          "m_o": "0615",
+          "a_c": "1200"
+        },
+        "date": "30122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 23.12.2026 do 03.01.2027",
+        "_id": "6b2533b56ee6d1bb78277c26"
       }
     ],
     "nurse": "Mgr. Dana Šamořilová",
