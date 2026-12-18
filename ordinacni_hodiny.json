@@ -494,7 +494,18 @@
       "sat": {},
       "sun": {}
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0830",
+          "a_c": "1430"
+        },
+        "date": "28122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 23.12.2026 do 03.01.2027",
+        "_id": "6b2533946ee6d1bb7827735e"
+      }
+    ],
     "nurse": "Mgr. Dana Šamořilová",
     "phone": "+420 910 444 699",
     "email": "sportlekchotebor@sdamp.cz",
