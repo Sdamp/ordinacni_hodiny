@@ -896,7 +896,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1500"
+        },
+        "date": "23122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
+        "_id": "6b254d136ee6d1bb78287671"
+      }
+    ],
     "nurse": "Markéta Špitálníková",
     "phone": "+420 910 444 688",
     "email": "endochotebor@sdamp.cz",
@@ -1024,7 +1035,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1500"
+        },
+        "date": "23122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
+        "_id": "6b254d136ee6d1bb782876a3"
+      }
+    ],
     "nurse": "Markéta Špitálníková",
     "phone": "+420 910 444 688",
     "email": "endochotebor@sdamp.cz",
