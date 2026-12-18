@@ -800,7 +800,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1500"
+        },
+        "date": "21122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 21.12.2026 do 03.01.2027",
+        "_id": "6b2548946ee6d1bb7828429d"
+      }
+    ],
     "nurse": "Mgr. Karolína Kotková",
     "phone": "+420 733 650 764, +420 910 444 643",
     "email": "nutrikolin@sdamp.cz",
