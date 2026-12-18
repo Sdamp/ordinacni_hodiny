@@ -3009,7 +3009,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 21.12.2026 do 03.01.2027",
+        "_id": "6b2549386ee6d1bb78284bd2"
+      }
+    ],
     "nurse": "",
     "phone": "",
     "email": "endobrod@sdamp.cz",
@@ -3073,7 +3084,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 21.12.2026 do 03.01.2027",
+        "_id": "6b2549386ee6d1bb78284bdb"
+      }
+    ],
     "nurse": null,
     "phone": null,
     "email": null,
