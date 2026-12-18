@@ -1486,12 +1486,12 @@
       {
         "day": {
           "m_o": "0700",
-          "a_c": "1200"
+          "a_c": "1300"
         },
         "date": "18122026",
         "closed": false,
-        "note": "Zavřeno - zástup MUDr. Pavlišová, Hlinsko, 08:00-12:00 hod.",
-        "_id": "6b2299e4664cd2fc829b39ef"
+        "note": "Dnes bude ordinovat MUDr. Jiří Hradec 7:00-13:00.",
+        "_id": "6b25321f6ee6d1bb78276a34"
       },
       {
         "day": {
