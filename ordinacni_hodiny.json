@@ -63,6 +63,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
         "_id": "6b254cc26ee6d1bb78286d11"
+      },
+      {
+        "day": {
+          "m_o": "0800",
+          "a_c": "1300"
+        },
+        "date": "29122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
+        "_id": "6b254d746ee6d1bb782880d9"
       }
     ],
     "nurse": "Markéta Špitálníková",
