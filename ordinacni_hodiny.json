@@ -53,7 +53,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0800",
+          "a_c": "1300"
+        },
+        "date": "22122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
+        "_id": "6b254cc26ee6d1bb78286d11"
+      }
+    ],
     "nurse": "Markéta Špitálníková",
     "phone": "+420 910 444 688",
     "email": "nefrochotebor@sdamp.cz",
