@@ -497,13 +497,13 @@
     "irregular_changes": [
       {
         "day": {
-          "m_o": "0830",
-          "a_c": "1430"
+          "m_o": "0700",
+          "a_c": "1500"
         },
         "date": "28122026",
         "closed": false,
         "note": "Zavřeno - neordinuje se od 23.12.2026 do 03.01.2027",
-        "_id": "6b2533946ee6d1bb7827735e"
+        "_id": "6b2535bf6ee6d1bb78279c87"
       }
     ],
     "nurse": "Mgr. Dana Šamořilová",
