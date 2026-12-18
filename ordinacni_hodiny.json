@@ -2457,6 +2457,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 23.12.2026 do 03.01.2027",
         "_id": "6b253d426ee6d1bb7827f1d0"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1530"
+        },
+        "date": "21122026",
+        "closed": false,
+        "note": "Ordinace otevřena - běžný provoz, dle objednání.",
+        "_id": "6b2540cd6ee6d1bb782804dc"
       }
     ],
     "nurse": "",
