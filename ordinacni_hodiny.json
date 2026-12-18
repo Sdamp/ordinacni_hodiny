@@ -2396,7 +2396,18 @@
         "note": ""
       }
     },
-    "irregular_changes": [],
+    "irregular_changes": [
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1530"
+        },
+        "date": "23122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 23.12.2026 do 03.01.2027",
+        "_id": "6b253d216ee6d1bb7827e494"
+      }
+    ],
     "nurse": "",
     "phone": "",
     "email": "",
