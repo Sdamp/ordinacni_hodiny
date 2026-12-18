@@ -936,6 +936,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
         "_id": "6b254d8b6ee6d1bb78288a3b"
+      },
+      {
+        "day": {
+          "m_o": "0600",
+          "a_c": "1500"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
+        "_id": "6b254d9a6ee6d1bb78288f33"
       }
     ],
     "nurse": "Markéta Špitálníková",
@@ -1095,6 +1105,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
         "_id": "6b254d8b6ee6d1bb78288a6e"
+      },
+      {
+        "day": {
+          "m_o": "0600",
+          "a_c": "1500"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
+        "_id": "6b254d9a6ee6d1bb78288f68"
       }
     ],
     "nurse": "Markéta Špitálníková",
