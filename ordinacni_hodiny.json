@@ -1715,6 +1715,16 @@
         "closed": false,
         "note": "Z provozních důvodů se neordinuje.",
         "_id": "6b22839f664cd2fc829adb90"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "31122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 03.01.2027",
+        "_id": "6b2550976ee6d1bb7828bb4d"
       }
     ],
     "nurse": "Eva Dvořáková, Dis",
