@@ -600,6 +600,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 22.12.2026 do 05.01.2027",
         "_id": "6b2547dc6ee6d1bb78282e89"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "29122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 05.01.2027",
+        "_id": "6b2548336ee6d1bb78283382"
       }
     ],
     "nurse": "Vendulka Beranová",
@@ -675,6 +685,16 @@
         "closed": false,
         "note": "Zavřeno - neordinuje se od 22.12.2026 do 05.01.2027",
         "_id": "6b2547dc6ee6d1bb78282ec0"
+      },
+      {
+        "day": {
+          "m_o": "0700",
+          "a_c": "1300"
+        },
+        "date": "29122026",
+        "closed": false,
+        "note": "Zavřeno - neordinuje se od 22.12.2026 do 05.01.2027",
+        "_id": "6b2548336ee6d1bb782833ba"
       }
     ],
     "nurse": "Vendulka Beranová",
